@@ -54,3 +54,7 @@ Based in India, with 4+ years of experience in client-facing technical support. 
 - **GitHub:** [github.com/sajidmanzoor730](https://github.com/sajidmanzoor730)
 
 Open to Technical Support Engineer opportunities focused on REST APIs, messaging, telecom and enterprise software support.
+
+## Project verification
+
+The linked project repositories describe their implementation scope, local reproduction steps and limitations. Consult their test results and CI history when evaluating demonstrated behavior.
