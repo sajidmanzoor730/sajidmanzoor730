@@ -58,3 +58,6 @@ Open to Technical Support Engineer opportunities focused on REST APIs, messaging
 ## Project verification
 
 The linked project repositories describe their implementation scope, local reproduction steps and limitations. Consult their test results and CI history when evaluating demonstrated behavior.
+
+<!-- Maintenance verification guidance -->
+**Profile maintenance:** Before publishing profile changes, verify repository links and distinguish measured project results from design goals.
