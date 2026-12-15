@@ -60,4 +60,4 @@ Open to Technical Support Engineer opportunities focused on REST APIs, messaging
 The linked project repositories describe their implementation scope, local reproduction steps and limitations. Consult their test results and CI history when evaluating demonstrated behavior.
 
 <!-- Maintenance verification guidance -->
-**Profile maintenance:** Before publishing profile changes, verify repository links and distinguish measured project results from design goals.
+**How to verify:** Project documentation distinguishes local demos, CI runs and proposed extensions. Cite the linked test or recorded output for a measured result; do not treat a demo or a planned capability as production deployment evidence.
